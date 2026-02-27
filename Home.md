@@ -22,20 +22,24 @@ Read about [Web Accessibility Compliance in Australia](https://www.linkedin.com/
 
 2. Goto Config section and click "Open" (login/init section is optional, until page need to accept cookies or login, see Help section).
 3.  It will open the config edit area. (be careful in editing it).
-4. Must update the 
+4. Must update the:
+
 start_url : the  website url to test
+
 url_prefix: it to avoid to test the external links from your website, value will be your website root url. Most cases same as start_url
+
 max_pages: maximum number of page to test. For initial test keep this number less. Full test of website, value can be upto 300.
 
+
 Example:
-`
-  start_url: 'https://pioneex.com/'
 
-  url_prefix: 'https://pioneex.com/'
+ ``` start_url: 'https://pioneex.com/'```
 
-  max_pages: 3
+  ```url_prefix: 'https://pioneex.com/'```
 
-`
+  ```max_pages: 3```
+
+
 
 <img width="951" height="407" alt="image" src="https://github.com/user-attachments/assets/6584a25c-9add-40ae-93bf-26581b4e6ad5" />
 
