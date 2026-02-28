@@ -4,7 +4,7 @@ Read about [Web Accessibility Compliance in Australia](https://www.linkedin.com/
 
 ## Getting Started
 ### Install
-1. Download [pioneex-accessx-windows-0.0.1.zip](https://github.com/pioneex-accessx/pioneex-accessx-windows/releases/download/0.0.1/pioneex-accessx-windows-0.0.1.zip) (for windows, other version to be available soon) from release page: https://github.com/pioneex-accessx/pioneex-accessx-windows/releases/tag/0.0.1 
+1. Download [pioneex-accessx-windows-0.0.1.zip](https://github.com/pioneex-accessx/pioneex-accessx-windows/releases/download/0.0.1/pioneex-accessx-windows-0.0.1.zip) (for windows) [pioneex-accessx-macOS-0.0.1.zip](https://github.com/pioneex-accessx/pioneex-accessx-windows/releases/download/0.0.1/pioneex-accessx-macOS-0.0.1.zip) (for macOS), (Linux version to be available soon) from this page.
 2. Extract the content in a folder.
 3. Goto extracted folder
 <img width="527" height="380" alt="image" src="https://github.com/user-attachments/assets/95a3a253-5de8-437a-af36-e0eec69951aa" />
