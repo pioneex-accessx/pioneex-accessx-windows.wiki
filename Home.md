@@ -1,7 +1,21 @@
-# Pioneex Accessx - web accessibility testing and auditing tool
-Easily test your website and get the executive dashboard and generate VPAT report. For more details see: [https://pioneex.com/](https://pioneex.com/) 
-Read about [Web Accessibility Compliance in Australia](https://www.linkedin.com/pulse/web-accessibility-compliance-australia-pioneexai-mr9dc?trackingId=u8HsaWOIdMKpq1IVQFwE%2Fg%3D%3D) and similar regulations are there for USA and most of the countries. This tool helps in achieving compliance.
+# Pioneex Accessx 
+### AccessX is an end-to-end accessibility testing platform combining AI-powered automation, guided manual testing, and compliance-ready reporting to ensure complete accessibility coverage across real user journeys, forms, and authenticated pages.
 
+Accessible websites not only expand your reach to a larger portion of the population, but are also a legal requirement in many countries. For example 
+read about [Web Accessibility Compliance in Australia](https://www.linkedin.com/pulse/web-accessibility-compliance-australia-pioneexai-mr9dc?trackingId=u8HsaWOIdMKpq1IVQFwE%2Fg%3D%3D) and similar regulations are there for USA and most of the countries. This tool helps in achieving compliance.
+Learn more about accessx at: www.pioneex.com
+
+Get your website evaluated with complete compliance reports. Choose option to Engage us or Do It Yourself using AccessX, a best-in class tool.
+
+## OPTION-1: Engage us, request for FREE Pilot testing 
+### No installation, get site evaluation done with comprehensive and compliance reports.
+* Just request using form at: [https://pioneex.com/](https://pioneex.com/accessx.php)
+or
+* Email us at: accessx@pioneex.com
+
+
+## OPTION-2 : Do it yourself (DIY)
+### Evaluate and generate compliance reports for your website yourself using AccessX, experience the excellence. Need any support? Reach us at: accessx@pioneex.com
 ## Getting Started
 ### Install
 1. Download [pioneex-accessx-windows-0.0.1.zip](https://github.com/pioneex-accessx/pioneex-accessx-windows/releases/download/0.0.1/pioneex-accessx-windows-0.0.1.zip) (for windows) [pioneex-accessx-macOS-0.0.1.zip](https://github.com/pioneex-accessx/pioneex-accessx-windows/releases/download/0.0.1/pioneex-accessx-macOS-0.0.1.zip) (for macOS), (Linux version to be available soon) from this page.
@@ -64,4 +78,5 @@ Example:
 18. Goto to VPAT button (top-left), update the details by clicking on "Edit VPAT Details", update and save.
 19. Click on Export VPAT (word) to generate your VPAT report in standard format using test report.
 <img width="928" height="433" alt="image" src="https://github.com/user-attachments/assets/2d7e1a10-730d-4a94-9150-656243089e7c" />
+
 
