@@ -31,7 +31,7 @@ or
 
 
 ### Web Accessibility Test
-1. To test any website, click on : "Test Execution" button (top left at homepage  http://localhost:5000)
+1. To test any website, click on : "Test Execution" button (top right buttons at homepage  http://localhost:5000)
 <img width="940" height="466" alt="image" src="https://github.com/user-attachments/assets/64eacb3d-fe79-408c-9603-89896f8d7288" />
 
 2. Goto Config section and click "Open" (login/init section is optional, until page need to accept cookies or login, see Help section).
